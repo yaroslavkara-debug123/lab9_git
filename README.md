@@ -1,8 +1,8 @@
-# Л Здесь будут публиковаться практические работы по GitHub
+# Здесь будут публиковаться практические работы по GitHub
 
 Добро пожаловать, коллеги!
 
-![просто босс](<"C:\Users\ceeeeeeeeeeeeb!\Downloads\дауай.jpg">)
+![просто босс]("C:\Users\ceeeeeeeeeeeeb!\labs\davaii.jpg")
 
 # Списоок языков программирования, которые мной изучены хоть НЕМНОГО:
 
@@ -10,5 +10,5 @@
 2. C
 3. Русский
 
-![шаманчек](<"C:\Users\ceeeeeeeeeeeeb!\Downloads\шаманчек.jpg">)
+![шаманчек]("C:\Users\ceeeeeeeeeeeeb!\labs\davaii.jpg")
 
